@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Pause on Inactive Tab",
+  "description": "Pause YouTube when the tab becomes inactive and resume when it becomes active.",
+  "version": "1.0",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.youtube.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
